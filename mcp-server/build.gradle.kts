@@ -4,7 +4,7 @@ plugins {
 }
 
 group = "dev.codex.bitwig"
-version = "0.4.0"
+version = "0.67.0"
 
 repositories {
     mavenCentral()
