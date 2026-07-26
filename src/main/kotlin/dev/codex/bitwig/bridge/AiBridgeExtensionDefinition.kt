@@ -12,7 +12,7 @@ class AiBridgeExtensionDefinition : ControllerExtensionDefinition() {
 
     override fun getAuthor() = "Local"
 
-    override fun getVersion() = "0.5.0"
+    override fun getVersion() = "0.54.0"
 
     override fun getId(): UUID = EXTENSION_ID
 
